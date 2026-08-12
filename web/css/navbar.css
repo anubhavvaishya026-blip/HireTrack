@@ -1,0 +1,42 @@
+body{
+    margin:0;
+    background:#eef3f8;
+    font-family:'Segoe UI',sans-serif;
+}
+
+.navbar{
+    position:fixed;
+    left:0;
+    top:0;
+    width:250px;
+    height:100vh;
+    background:linear-gradient(180deg,#0f172a,#2563eb);
+    padding:20px;
+    overflow:auto;
+}
+
+.navbar h2{
+    color:#fff;
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.navbar a{
+    display:block;
+    color:#fff;
+    text-decoration:none;
+    padding:14px 18px;
+    margin:8px 0;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.navbar a:hover{
+    background:rgba(255,255,255,.15);
+    padding-left:24px;
+}
+
+.main{
+    margin-left:250px;
+    padding:30px;
+}
